@@ -24,7 +24,7 @@ I'm a Software Engineer at **Thomson Reuters**, where I work on the search and i
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/PeepSheep99/parali-setu">Parali Setu</a></h4>
-      <sub>Google Cloud AI Builder Cup 2026</sub>
+      <sub>Google Cloud AI Builder Cup 2026 · co-built with a teammate</sub>
       <p>A voice agent that lets farmers sell crop residue instead of burning it, by talking in Punjabi, Hindi or English. The model handles language, optimizers handle every number, and satellites handle timing.</p>
       <p><b>0.96</b> groundedness &nbsp;·&nbsp; <b>40/40</b> test bookings &nbsp;·&nbsp; <b>0</b> invented numbers in 181 replies</p>
       <p><sub>Gemini · FastAPI · BigQuery TimesFM · Earth Engine · OR-Tools · Cloud Run</sub></p>
@@ -32,7 +32,7 @@ I'm a Software Engineer at **Thomson Reuters**, where I work on the search and i
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/PeepSheep99/clinical-document-copilot">Clinical Document Copilot</a></h4>
-      <sub>Snowflake CoCo CLI Hackathon 2026</sub>
+      <sub>Snowflake CoCo CLI Hackathon 2026 · team project</sub>
       <p>Question answering over patient records and clinical documents that cites its sources or refuses. LLM narration is kept only if every citation survives the check.</p>
       <p><b>Cite or refuse</b> &nbsp;·&nbsp; tested refusals &nbsp;·&nbsp; citation checks on every answer</p>
       <p><sub>Snowflake Snowpark · Cortex · Streamlit · Python</sub></p>
